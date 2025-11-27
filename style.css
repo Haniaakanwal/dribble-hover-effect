@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+        height: 100%;
+    width: 100%;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 5%;
+    
+}
+.box{
+    height: 200px;
+    width: 250px;
+    border-radius: 10px;
+overflow: hidden;
+}
+.box img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+     border-radius: 10px;
+}
+.box .bottom{
+    height:70px;
+    width: 100%;
+    background: linear-gradient(transparent,rgba(69, 69, 69, 0.758));
+    transition: all ease 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+}
+.box:hover .bottom{
+    transform: translateY(-70px);
+}
+.bottom i{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    padding: 5px;
+    color: white;
+    font-size: 25px;
+}
