@@ -1,52 +1,149 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-html,body{
-    height: 100%;
-    width: 100%;
+
+html, body {
+  height: 100%;
+  width: 100%;
 }
-main{
-        height: 100%;
-    width: 100%;
-    background-color: aliceblue;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    padding: 5%;
-    
+
+main {
+  height: 100%;
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
-.box{
-    height: 200px;
-    width: 250px;
-    border-radius: 10px;
-overflow: hidden;
+main header {
+  height: 7rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem;
 }
-.box img{
-    height: 100%;
-    width: 100%;
-    object-fit: cover;
-     border-radius: 10px;
+main header .left {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
 }
-.box .bottom{
-    height:70px;
-    width: 100%;
-    background: linear-gradient(transparent,rgba(69, 69, 69, 0.758));
-    transition: all ease 0.5s;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 15px;
+main header .left a {
+  color: black;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-decoration: none;
 }
-.box:hover .bottom{
-    transform: translateY(-70px);
+main header .left img {
+  width: 7rem;
 }
-.bottom i{
-    height: 40px;
-    width: 40px;
-    border-radius: 50%;
-    padding: 5px;
-    color: white;
-    font-size: 25px;
+main header .right button {
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  color: rgb(0, 0, 0);
+  font-weight: 700;
+  font-size: 1.1rem;
+  background-color: rgb(255, 255, 255);
+  border: none;
 }
+main header .right button:nth-child(2) {
+  color: white;
+  background-color: black;
+}
+main .view1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  width: 100%;
+}
+main .view1 .left {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 50%;
+  padding: 0 4rem;
+  gap: 2rem;
+}
+main .view1 .left h1 {
+  font-size: 3.5rem;
+  line-height: 3.6rem;
+}
+main .view1 .left p {
+  font-size: 1.1rem;
+}
+main .view1 .left button {
+  padding: 0.8rem 2rem;
+  border-radius: 2rem;
+  color: rgb(0, 0, 0);
+  font-weight: 700;
+  font-size: 1rem;
+  background-color: rgb(255, 255, 255);
+  border: none;
+}
+main .view1 .left button:nth-child(1) {
+  background-color: rgb(41, 41, 41);
+  color: white;
+}
+main .view1 .left input {
+  padding: 1.5rem;
+  width: 100%;
+  border-radius: 2rem;
+  border: none;
+  background-color: rgb(244, 244, 244);
+}
+main .view1 .left input::-moz-placeholder {
+  font-size: 1rem;
+  color: rgb(30, 30, 30);
+}
+main .view1 .left input::placeholder {
+  font-size: 1rem;
+  color: rgb(30, 30, 30);
+}
+main .view1 .right {
+  width: 50%;
+  padding: 1rem 3rem;
+}
+main .view1 .right video {
+  width: 100%;
+  border-radius: 2rem;
+}
+main .view2 {
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+main .view2 .box {
+  height: 200px;
+  width: 250px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+main .view2 .box img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+main .view2 .box .bottom {
+  height: 70px;
+  width: 100%;
+  background: linear-gradient(transparent, rgb(123, 123, 123));
+  transition: all ease 0.5s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+}
+main .view2 .box .bottom i {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  padding: 5px;
+  color: white;
+  font-size: 25px;
+}
+main .view2 .box:hover .bottom {
+  transform: translateY(-70px);
+}/*# sourceMappingURL=style.css.map */
